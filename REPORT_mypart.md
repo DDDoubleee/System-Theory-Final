@@ -214,24 +214,6 @@ PPO 的步數是 DQN 的 3 倍，且 seed 之間不一致，所以「PPO 比 DQN
 
 ---
 
-## 7. 未完成和未來的方向
-
-### 7.1 進行中
-
-- 目前沒有進行中的實驗。
-
-### 7.2 未來工作
-
-- **〔待補〕seed 2**：bus36 四個方法全補約 10.4 小時，只補 PPO + DQN 約 6.4 小時。
-- **〔待補〕補齊教授表格**：Prioritized DQN、A3C / A2C。
-- **〔待補〕bus118 多 seed、DQN 用更大的 buffer 與同步數**，確認 PPO 優於 DQN 是演算法差異。
-- **〔待補〕失敗診斷**：用 `diag_failures.py` 把早死劇本分成過載與攻擊，驗證季節分析的推測。
-- **〔待補〕純策略的動作分布**：DQN 與 PPO 選 noop 的比例（§5.3）。
-- **〔未來工作〕macro 訓練到 100 萬步**，驗證 reward 修正是否只影響純策略（§4.3）。
-- **〔未來工作〕把再調度改成「提早且小幅」**，呼應學長在 bus118 的發現，並避免 §4.6 的副作用。
-
----
-
 ## 附錄：結果檔與重現
 
 - 環境：`~/l2rpn/.venv`（Python 3.12、grid2op 1.11.0、lightsim2grid 0.9.0、SB3 2.3.2、torch 2.2.0 CPU）；RL2Grid 在 `~/l2rpn/RL2Grid`（已打 patch）；學長的 repo 在 `~/l2rpn/system-theory/final`。
