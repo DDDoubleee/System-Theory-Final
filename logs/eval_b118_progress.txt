@@ -1,0 +1,8 @@
+start Sun Dec 13 12:13:03 CST 2026
+PPO pure done Sun Dec 13 12:15:33 CST 2026
+DQN pure done Sun Dec 13 12:16:45 CST 2026
+PPO sim done Sun Dec 13 13:24:02 CST 2026
+DQN sim done Sun Dec 13 14:21:16 CST 2026
+PPO sim+rd2 done Sun Dec 13 16:26:05 CST 2026
+all done Sun Dec 13 16:26:05 CST 2026
+ppo300k done Sun Dec 13 17:44:19 CST 2026

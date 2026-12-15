@@ -1,0 +1,4 @@
+start Mon Dec 14 00:02:27 CST 2026
+train finished Mon Dec 14 02:15:40 CST 2026
+CK=/home/double/l2rpn/RL2Grid/checkpoint/final_DQN_bus118-M_T_0_0_H___1797177754_46486.tar
+all done Mon Dec 14 03:07:24 CST 2026

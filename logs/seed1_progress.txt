@@ -1,0 +1,6 @@
+start Thu Dec 10 21:55:05 CST 2026
+1 PPO orig 1M finished Fri Dec 11 02:39:33 CST 2026
+2 DQN finished Fri Dec 11 04:32:48 CST 2026
+3 PPO macro finished Fri Dec 11 06:56:37 CST 2026
+4 DQN dueling+double finished Fri Dec 11 08:45:03 CST 2026
+all done Fri Dec 11 08:45:03 CST 2026

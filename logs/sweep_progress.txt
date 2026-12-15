@@ -1,0 +1,5 @@
+stop-rho 0.95 done Mon Dec  7 19:55:29 CST 2026
+stop-rho 0.85 done Mon Dec  7 20:07:40 CST 2026
+stop-rho 0.8 done Mon Dec  7 20:21:24 CST 2026
+stop-rho 0.7 done Mon Dec  7 20:36:20 CST 2026
+topk30 (no stop) done Mon Dec  7 20:39:29 CST 2026
